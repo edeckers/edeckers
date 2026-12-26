@@ -2,6 +2,10 @@
 
 **Utrecht, NL based developer with a passion for coding and solving problems.**
 
+## ⌚ What I'm building
+
+[Mitakt](https://mitakt.com) reads your workouts, sleep and heart rate straight off your sports watch. Your data, in open formats, no account needed. It's in open beta for [Android, iPhone and the web](https://github.com/mitakt-hq), and the source is coming soon.
+
 ## 🎮 Some of my pet projects
 
 - [Educational 1Password implementation](https://github.com/edeckers/lib1password-unofficial) - TypeScript library + [interactive explainer](https://passwords.lgtm.it) showing how password managers work
